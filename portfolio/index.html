@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lance Torres // Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="bg-slash"></div>
+
+  <header>
+    <a href="#about" class="logo">Duke Lance E. Torres</a>
+    <nav>
+      <a href="#about" class="nav-link"><span>About</span></a>
+      <a href="#skills" class="nav-link"><span>Skills & Cert</span></a>
+      <a href="#projects" class="nav-link"><span>Projects</span></a>
+      <a href="#contacts" class="nav-link"><span>Contacts</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!--ABOUT-->
+    <section id="about" class="hero">
+      <div>
+        <div class="hero-greeting">Hello, I am</div>
+        <h1 class="hero-title">Lance Torres</h1>
+        <div class="hero-role"><span>Aspiring Full Stack IT Student</span></div>
+        <p class="hero-bio">
+          I am currently taking <strong>BSIT at FEU Cavite - Philippines</strong>. Learning every opportunity I get in this course—building hands-on skills across <strong>Python</strong>, <strong>C++</strong>, <strong>Graphic Design</strong>, <strong>Soldering/Welding</strong>, and modern web development.
+        </p>
+        <div class="cta-group">
+          <a href="#projects" class="p5-btn primary"><span>View Projects</span></a>
+          <a href="#contacts" class="p5-btn"><span>Contact Me</span></a>
+        </div>
+      </div>
+
+      <div class="portrait-wrapper">
+        <div class="portrait-card">
+          <!-- Put your photo at assets/images/torresPhoto.png -->
+          <img src="assets/images/torresPhoto.png" alt="Lance Torres">
+          <div class="portrait-tag">BSIT // FEU CAVITE</div>
+        </div>
+      </div>
+    </section>
+
+    <!--SKILLS & CERTIFICATES-->
+    <section id="skills" class="section-block">
+      <h2 class="section-header reveal">Skills & Certificates</h2>
+      <div class="skills-cert-grid">
+
+        <!-- Skills Panel -->
+        <div class="p5-panel reveal">
+          <div class="panel-title">
+            <span>Core Skills</span>
+            <span class="card-tag">Arsenal</span>
+          </div>
+
+
+          <div class="skill-tags">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C++</span>
+            <span class="skill-pill">Graphic Design</span>
+            <span class="skill-pill">Soldering</span>
+          </div>
+
+
+          <div class="extra-skills" id="extraSkills">
+            <span class="skill-pill">HTML & CSS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">UI/UX Prototyping</span>
+            <span class="skill-pill">Git & VS Code</span>
+            <span class="skill-pill">Welding</span>
+          </div>
+          <button class="p5-btn" id="toggleSkillsBtn" type="button">
+            <span id="toggleSkillsText">View More</span>
+          </button>
+        </div>
+
+        <!-- Certificates Panel -->
+        <div class="p5-panel reveal">
+          <div class="panel-title">
+            <span>Certificates</span>
+            <span class="card-tag">Verified</span>
+          </div>
+
+          <ul class="cert-list">
+
+          <li class="cert-item" data-img="assets/certificates/bsit-degree.png" tabindex="0" role="button">
+           <span>BSIT Degree</span>
+           <span class="cert-badge">Loading</span>
+          </li>
+
+          <li class="cert-item" data-img="assets/resume/resume.png" tabindex="0" role="button">
+            <span>Resume</span>
+            <span class="cert-badge">Loading</span>
+          </li>
+
+          <li class="cert-item" data-img="assets/certificates/ncII.jpg" tabindex="0" role="button">
+          <span>TESDA National Certificate</span>
+          <span class="cert-badge">Compleated</span>
+          </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!--ROJECTS-->
+    <section id="projects" class="section-block">
+      <h2 class="section-header reveal">Projects</h2>
+      <div class="projects-grid">
+
+
+        <article class="p5-panel reveal">
+          <span class="card-tag">01 // Featured Build</span>
+          <h3>Pomadoro Timer WebApp</h3>
+          <p>Pomodoro Timer with added tasks featurewith working alarms and some snappy UI. Inspired by marvel anti-hero Task Master</p>
+          <div class="tech-stack">
+            <span class="tech-pill">HTML/CSS</span>
+            <span class="tech-pill">JavaScript</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://relaxed-cendol-9e1382.netlify.app/" target="_blank" rel="noopener" class="p5-btn primary small"><span>View Project</span></a>
+          </div>
+        </article>
+
+        <article class="p5-panel reveal">
+          <span class="card-tag">02 // Web Platform</span>
+          <h3>Strava-Like Web Dashboard</h3>
+          <p>Companion performance dashboard focusing on responsive UI cards, progress summaries, and interactive user activity feeds.</p>
+          <div class="tech-stack">
+            <span class="tech-pill">HTML</span>
+            <span class="tech-pill">UI Design</span>
+            <span class="tech-pill">CSS</span>
+            <span class="tech-pill">Graphic Design</span>
+          </div>
+          <div class="project-links">
+            <a href="https://hi0p9090.github.io/finals-website-final/" target="_blank" rel="noopener" class="p5-btn primary small"><span>View Project</span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <section id="contacts" class="reveal">
+      <div class="calling-card">
+        <h2>Contacts & Socials</h2>
+        <p><strong>Want to collaborate or connect?</strong> Reach out directly via email, phone, or any of my social handles below.</p>
+
+        <div class="contact-grid">
+          <div class="contact-box">
+            <small>Email</small>
+            <strong id="emailText">torreslance699@gmail.com</strong>
+          </div>
+          <div class="contact-box">
+            <small>Phone</small>
+            <strong>0995-019-8246</strong>
+          </div>
+        </div>
+
+        <div class="socials-row">
+          <button class="p5-btn primary" id="copyEmailBtn" type="button">
+            <span id="copyBtnText">Copy Email</span>
+          </button>
+
+
+          <a href="#contacts" class="social-chip">IG / X: @lanceto_</a>
+          <a href="#contacts" class="social-chip">FB: Duke Lance</a>
+          <a href="#contacts" class="social-chip">GitHub / ID: HI0P9090</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CERTIFICATE VIEWER (pop-up) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">&#10005;</button>
+      <img id="lightboxImg" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
